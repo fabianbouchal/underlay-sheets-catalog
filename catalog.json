@@ -6,7 +6,7 @@
     "language": "de",
     "semitoneSpan": 16,
     "fits18String": true,
-    "bars": 18,
+    "bars": 17,
     "file": "songs/die-gedanken-sind-frei.mxl"
   },
   {
@@ -14,9 +14,9 @@
     "title": "Guten Abend, gut' Nacht",
     "category": "Kinderlieder",
     "language": "de",
-    "semitoneSpan": 14,
+    "semitoneSpan": 12,
     "fits18String": true,
-    "bars": 16,
+    "bars": 17,
     "file": "songs/guten-abend-gut-nacht.mxl"
   },
   {
@@ -24,9 +24,9 @@
     "title": "Greensleeves",
     "category": "Volkslieder",
     "language": "instrumental",
-    "semitoneSpan": 12,
+    "semitoneSpan": 15,
     "fits18String": true,
-    "bars": 13,
+    "bars": 16,
     "file": "songs/greensleeves.mid"
   }
 ]

@@ -81,22 +81,47 @@ def infer_language(score: Any, title: str) -> str:
 
 
 def extract_melody_part(score: Any) -> Any:
-    """Return the highest/primary melody part so multi-staff piano scores evaluate cleanly."""
+    """Choose the primary vocal/melody part (preferring parts with lyrics or highest treble register)."""
     parts = list(getattr(score, "parts", []))
     if not parts:
         return score
-    return parts[0]
+
+    best_part = parts[0]
+    best_score = float("-inf")
+    for idx, part in enumerate(parts):
+        notes = list(part.recurse().notes)
+        if not notes:
+            continue
+        lyric_count = sum(1 for n in notes if getattr(n, "lyric", None))
+        pitches = [
+            max(p.midi for p in n.pitches) if n.isChord else n.pitch.midi
+            for n in notes
+            if n.isChord or hasattr(n, "pitch")
+        ]
+        avg_midi = (sum(pitches) / len(pitches)) if pitches else 60
+        name = (getattr(part, "partName", "") or "").lower()
+
+        sc = lyric_count * 25.0 + avg_midi * 1.5 - idx * 10.0
+        if any(w in name for w in ("melod", "vocal", "voice", "sopran", "lead")):
+            sc += 150.0
+        if any(w in name for w in ("bass", "drum", "perc", "accompan", "left")):
+            sc -= 200.0
+        if sc > best_score:
+            best_score = sc
+            best_part = part
+
+    return best_part
 
 
 def can_fit_18_string_with_transposition(midi_pitches: list[int], bars: int) -> bool:
-    """Test transpositions -12..+12 semitones to see if 100% of notes land inside B3..E5 and <= 24 bars."""
+    """Test transpositions -24..+24 semitones to see if 100% of notes land inside B3..E5 and <= 24 bars."""
     if not midi_pitches:
         return True
     span = max(midi_pitches) - min(midi_pitches)
     if span > (COMPACT_18_STRING_COUNT - 1) or bars > MAX_SINGLE_PAGE_BARS:
         return False
 
-    for shift in range(-12, 13):
+    for shift in range(-24, 25):
         if all(COMPACT_18_LOWEST_MIDI <= (p + shift) <= COMPACT_18_HIGHEST_MIDI for p in midi_pitches):
             return True
     return False
@@ -111,16 +136,27 @@ def analyze_and_export_score(
     keep_midi: bool = False,
     original_midi_path: Path | None = None,
 ) -> dict[str, Any] | None:
-    melody_part = extract_melody_part(score)
+    # Expand repeats when possible so repeated sections are never dropped
+    try:
+        expanded_score = score.expandRepeats()
+    except Exception:
+        expanded_score = score
 
+    melody_part = extract_melody_part(expanded_score)
+
+    # Prefer voice 1 inside each measure when multiple voices exist (avoids alto/bass harmony bleed)
     midi_pitches: list[int] = []
-    for element in melody_part.recurse().notes:
-        if element.isChord:
-            # Take highest melody pitch of chord
-            top_pitch = max(p.midi for p in element.pitches)
-            midi_pitches.append(int(top_pitch))
-        elif hasattr(element, "pitch"):
-            midi_pitches.append(int(element.pitch.midi))
+    measures = list(melody_part.getElementsByClass(m21.stream.Measure))
+    streams_to_scan = measures if measures else [melody_part]
+    for m in streams_to_scan:
+        voices = list(m.voices) if hasattr(m, "voices") and m.voices else [m]
+        top_voice = voices[0]
+        for element in top_voice.recurse().notes:
+            if element.isChord:
+                top_pitch = max(p.midi for p in element.pitches)
+                midi_pitches.append(int(top_pitch))
+            elif hasattr(element, "pitch"):
+                midi_pitches.append(int(element.pitch.midi))
 
     if not midi_pitches:
         return None
@@ -149,8 +185,8 @@ def analyze_and_export_score(
     else:
         out_filename = f"{song_id}.mxl"
         out_path = songs_dir / out_filename
-        # Export clean compressed MusicXML (.mxl)
-        score.write("mxl", fp=str(out_path))
+        # Export clean compressed MusicXML (.mxl) with repeats expanded
+        expanded_score.write("mxl", fp=str(out_path))
 
     return {
         "id": song_id,
