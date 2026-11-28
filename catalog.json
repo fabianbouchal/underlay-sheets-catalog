@@ -1,13 +1,93 @@
 [
   {
-    "id": "die-gedanken-sind-frei",
-    "title": "Die Gedanken sind frei",
-    "category": "Volkslieder",
+    "id": "a-b-c-die-katze-lief-im-schnee",
+    "title": "A, B, C, die Katze lief im Schnee",
+    "category": "Kinderlieder",
     "language": "de",
-    "semitoneSpan": 16,
+    "semitoneSpan": 13,
+    "fits18String": true,
+    "bars": 6,
+    "file": "songs/a-b-c-die-katze-lief-im-schnee.mxl"
+  },
+  {
+    "id": "alle-voegel-sind-schon-da",
+    "title": "Alle Vögel sind schon da",
+    "category": "Kinderlieder",
+    "language": "de",
+    "semitoneSpan": 12,
+    "fits18String": true,
+    "bars": 12,
+    "file": "songs/alle-voegel-sind-schon-da.mxl"
+  },
+  {
+    "id": "bruder-jakob-fr-re-jacques",
+    "title": "Bruder Jakob (Frère Jacques)",
+    "category": "Kinderlieder",
+    "language": "de",
+    "semitoneSpan": 14,
+    "fits18String": true,
+    "bars": 8,
+    "file": "songs/bruder-jakob-fr-re-jacques.mxl"
+  },
+  {
+    "id": "bruederchen-komm-tanz-mit-mir",
+    "title": "Brüderchen, komm tanz mit mir",
+    "category": "Kinderlieder",
+    "language": "de",
+    "semitoneSpan": 17,
+    "fits18String": true,
+    "bars": 8,
+    "file": "songs/bruederchen-komm-tanz-mit-mir.mxl"
+  },
+  {
+    "id": "der-kuckuck-und-der-esel",
+    "title": "Der Kuckuck und der Esel",
+    "category": "Kinderlieder",
+    "language": "de",
+    "semitoneSpan": 9,
+    "fits18String": true,
+    "bars": 13,
+    "file": "songs/der-kuckuck-und-der-esel.mxl"
+  },
+  {
+    "id": "die-bluemelein-sie-schlafen",
+    "title": "Die Blümelein, sie schlafen",
+    "category": "Kinderlieder",
+    "language": "de",
+    "semitoneSpan": 14,
     "fits18String": true,
     "bars": 17,
-    "file": "songs/die-gedanken-sind-frei.mxl"
+    "file": "songs/die-bluemelein-sie-schlafen.mxl"
+  },
+  {
+    "id": "ein-maennlein-steht-im-walde",
+    "title": "Ein Männlein steht im Walde",
+    "category": "Kinderlieder",
+    "language": "de",
+    "semitoneSpan": 14,
+    "fits18String": true,
+    "bars": 17,
+    "file": "songs/ein-maennlein-steht-im-walde.mxl"
+  },
+  {
+    "id": "es-tanzt-ein-bi-ba-butzemann",
+    "title": "Es tanzt ein Bi-Ba-Butzemann",
+    "category": "Kinderlieder",
+    "language": "de",
+    "semitoneSpan": 12,
+    "fits18String": true,
+    "bars": 9,
+    "file": "songs/es-tanzt-ein-bi-ba-butzemann.mxl"
+  },
+  {
+    "id": "es-war-eine-mutter",
+    "title": "Es war eine Mutter",
+    "category": "Kinderlieder",
+    "language": "de",
+    "semitoneSpan": 12,
+    "fits18String": true,
+    "bars": 17,
+    "file": "songs/es-war-eine-mutter.mxl"
   },
   {
     "id": "guten-abend-gut-nacht",
@@ -20,13 +100,593 @@
     "file": "songs/guten-abend-gut-nacht.mxl"
   },
   {
+    "id": "hopp-hopp-hopp-pferdchen-lauf-galopp",
+    "title": "Hopp, hopp, hopp, Pferdchen lauf Galopp",
+    "category": "Kinderlieder",
+    "language": "de",
+    "semitoneSpan": 12,
+    "fits18String": true,
+    "bars": 12,
+    "file": "songs/hopp-hopp-hopp-pferdchen-lauf-galopp.mxl"
+  },
+  {
+    "id": "hoppe-hoppe-reiter",
+    "title": "Hoppe, hoppe, Reiter",
+    "category": "Kinderlieder",
+    "language": "de",
+    "semitoneSpan": 9,
+    "fits18String": true,
+    "bars": 12,
+    "file": "songs/hoppe-hoppe-reiter.mxl"
+  },
+  {
+    "id": "haenschen-klein",
+    "title": "Hänschen klein",
+    "category": "Kinderlieder",
+    "language": "de",
+    "semitoneSpan": 7,
+    "fits18String": true,
+    "bars": 16,
+    "file": "songs/haenschen-klein.mxl"
+  },
+  {
+    "id": "haensel-und-gretel",
+    "title": "Hänsel und Gretel",
+    "category": "Kinderlieder",
+    "language": "de",
+    "semitoneSpan": 7,
+    "fits18String": true,
+    "bars": 16,
+    "file": "songs/haensel-und-gretel.mxl"
+  },
+  {
+    "id": "ich-geh-mit-meiner-laterne",
+    "title": "Ich geh mit meiner Laterne",
+    "category": "Kinderlieder",
+    "language": "de",
+    "semitoneSpan": 12,
+    "fits18String": false,
+    "bars": 32,
+    "file": "songs/ich-geh-mit-meiner-laterne.mxl"
+  },
+  {
+    "id": "kommt-ein-vogel-geflogen",
+    "title": "Kommt ein Vogel geflogen",
+    "category": "Kinderlieder",
+    "language": "de",
+    "semitoneSpan": 10,
+    "fits18String": true,
+    "bars": 9,
+    "file": "songs/kommt-ein-vogel-geflogen.mxl"
+  },
+  {
+    "id": "old-macdonald-had-a-farm",
+    "title": "Old MacDonald Had a Farm",
+    "category": "Kinderlieder",
+    "language": "en",
+    "semitoneSpan": 9,
+    "fits18String": true,
+    "bars": 16,
+    "file": "songs/old-macdonald-had-a-farm.mxl"
+  },
+  {
+    "id": "air-auf-der-g-saite-bach",
+    "title": "Air (Orchestersuite Nr. 3)",
+    "category": "Klassik",
+    "language": "instrumental",
+    "semitoneSpan": 14,
+    "fits18String": true,
+    "bars": 18,
+    "file": "songs/air-auf-der-g-saite-bach.mxl"
+  },
+  {
+    "id": "ave-maria-schubert",
+    "title": "Ave Maria (Ellens Gesang III, D. 839)",
+    "category": "Klassik",
+    "language": "instrumental",
+    "semitoneSpan": 30,
+    "fits18String": false,
+    "bars": 17,
+    "file": "songs/ave-maria-schubert.mxl"
+  },
+  {
+    "id": "fuer-elise-beethoven",
+    "title": "Für Elise (Thema)",
+    "category": "Klassik",
+    "language": "instrumental",
+    "semitoneSpan": 17,
+    "fits18String": true,
+    "bars": 22,
+    "file": "songs/fuer-elise-beethoven.mxl"
+  },
+  {
+    "id": "gymnopedie-nr-1-satie",
+    "title": "Gymnopédie Nr. 1",
+    "category": "Klassik",
+    "language": "instrumental",
+    "semitoneSpan": 9,
+    "fits18String": true,
+    "bars": 24,
+    "file": "songs/gymnopedie-nr-1-satie.mxl"
+  },
+  {
+    "id": "kanon-in-d-pachelbel",
+    "title": "Kanon in D (Thema)",
+    "category": "Klassik",
+    "language": "instrumental",
+    "semitoneSpan": 24,
+    "fits18String": false,
+    "bars": 24,
+    "file": "songs/kanon-in-d-pachelbel.mxl"
+  },
+  {
+    "id": "menuett-in-g-dur-bach",
+    "title": "Menuett in G-Dur (BWV Anh. 114)",
+    "category": "Klassik",
+    "language": "instrumental",
+    "semitoneSpan": 24,
+    "fits18String": false,
+    "bars": 32,
+    "file": "songs/menuett-in-g-dur-bach.mxl"
+  },
+  {
+    "id": "nocturne-es-dur-op-9-nr-2-chopin",
+    "title": "Nocturne Es-Dur (Op. 9 Nr. 2)",
+    "category": "Klassik",
+    "language": "instrumental",
+    "semitoneSpan": 16,
+    "fits18String": true,
+    "bars": 20,
+    "file": "songs/nocturne-es-dur-op-9-nr-2-chopin.mxl"
+  },
+  {
+    "id": "praeludium-c-dur-bwv-846",
+    "title": "Präludium C-Dur (BWV 846)",
+    "category": "Klassik",
+    "language": "instrumental",
+    "semitoneSpan": 26,
+    "fits18String": false,
+    "bars": 20,
+    "file": "songs/praeludium-c-dur-bwv-846.mxl"
+  },
+  {
+    "id": "klaviersonate-c-dur-kv-545-mozart",
+    "title": "Sonate facile C-Dur (KV 545)",
+    "category": "Klassik",
+    "language": "instrumental",
+    "semitoneSpan": 24,
+    "fits18String": false,
+    "bars": 20,
+    "file": "songs/klaviersonate-c-dur-kv-545-mozart.mxl"
+  },
+  {
+    "id": "spanische-romanze-romance-an-nimo",
+    "title": "Spanische Romanze (Romance Anónimo)",
+    "category": "Klassik",
+    "language": "instrumental",
+    "semitoneSpan": 21,
+    "fits18String": false,
+    "bars": 16,
+    "file": "songs/spanische-romanze-romance-an-nimo.mxl"
+  },
+  {
+    "id": "staendchen-serenade-schubert",
+    "title": "Ständchen (Leise flehen meine Lieder)",
+    "category": "Klassik",
+    "language": "instrumental",
+    "semitoneSpan": 19,
+    "fits18String": false,
+    "bars": 24,
+    "file": "songs/staendchen-serenade-schubert.mxl"
+  },
+  {
+    "id": "tanz-der-zuckerfee-tschaikowski",
+    "title": "Tanz der Zuckerfee (Nussknacker)",
+    "category": "Klassik",
+    "language": "instrumental",
+    "semitoneSpan": 37,
+    "fits18String": false,
+    "bars": 24,
+    "file": "songs/tanz-der-zuckerfee-tschaikowski.mxl"
+  },
+  {
+    "id": "ungarischer-tanz-nr-5-brahms",
+    "title": "Ungarischer Tanz Nr. 5",
+    "category": "Klassik",
+    "language": "instrumental",
+    "semitoneSpan": 27,
+    "fits18String": false,
+    "bars": 24,
+    "file": "songs/ungarischer-tanz-nr-5-brahms.mxl"
+  },
+  {
+    "id": "amazing-grace",
+    "title": "Amazing Grace",
+    "category": "Volkslieder",
+    "language": "en",
+    "semitoneSpan": 12,
+    "fits18String": true,
+    "bars": 17,
+    "file": "songs/amazing-grace.mxl"
+  },
+  {
+    "id": "auf-der-schwaeb-sche-eisebahne",
+    "title": "Auf der schwäb'sche Eisebahne",
+    "category": "Volkslieder",
+    "language": "de",
+    "semitoneSpan": 9,
+    "fits18String": true,
+    "bars": 16,
+    "file": "songs/auf-der-schwaeb-sche-eisebahne.mxl"
+  },
+  {
+    "id": "auld-lang-syne",
+    "title": "Auld Lang Syne",
+    "category": "Volkslieder",
+    "language": "en",
+    "semitoneSpan": 14,
+    "fits18String": true,
+    "bars": 17,
+    "file": "songs/auld-lang-syne.mxl"
+  },
+  {
+    "id": "barbara-allen",
+    "title": "Barbara Allen",
+    "category": "Volkslieder",
+    "language": "en",
+    "semitoneSpan": 14,
+    "fits18String": true,
+    "bars": 17,
+    "file": "songs/barbara-allen.mxl"
+  },
+  {
+    "id": "bella-ciao",
+    "title": "Bella Ciao",
+    "category": "Volkslieder",
+    "language": "it",
+    "semitoneSpan": 13,
+    "fits18String": true,
+    "bars": 9,
+    "file": "songs/bella-ciao.mxl"
+  },
+  {
+    "id": "bunt-sind-schon-die-waelder",
+    "title": "Bunt sind schon die Wälder",
+    "category": "Volkslieder",
+    "language": "de",
+    "semitoneSpan": 13,
+    "fits18String": true,
+    "bars": 12,
+    "file": "songs/bunt-sind-schon-die-waelder.mxl"
+  },
+  {
+    "id": "die-gedanken-sind-frei",
+    "title": "Die Gedanken sind frei",
+    "category": "Volkslieder",
+    "language": "de",
+    "semitoneSpan": 16,
+    "fits18String": true,
+    "bars": 17,
+    "file": "songs/die-gedanken-sind-frei.mxl"
+  },
+  {
+    "id": "down-by-the-salley-gardens",
+    "title": "Down by the Salley Gardens",
+    "category": "Volkslieder",
+    "language": "en",
+    "semitoneSpan": 14,
+    "fits18String": true,
+    "bars": 17,
+    "file": "songs/down-by-the-salley-gardens.mxl"
+  },
+  {
+    "id": "drunken-sailor",
+    "title": "Drunken Sailor",
+    "category": "Volkslieder",
+    "language": "en",
+    "semitoneSpan": 14,
+    "fits18String": true,
+    "bars": 8,
+    "file": "songs/drunken-sailor.mxl"
+  },
+  {
     "id": "greensleeves",
     "title": "Greensleeves",
     "category": "Volkslieder",
-    "language": "instrumental",
+    "language": "en",
     "semitoneSpan": 15,
     "fits18String": true,
     "bars": 16,
-    "file": "songs/greensleeves.mid"
+    "file": "songs/greensleeves.mxl"
+  },
+  {
+    "id": "hejo-spann-den-wagen-an",
+    "title": "Hejo, spann den Wagen an",
+    "category": "Volkslieder",
+    "language": "de",
+    "semitoneSpan": 12,
+    "fits18String": true,
+    "bars": 6,
+    "file": "songs/hejo-spann-den-wagen-an.mxl"
+  },
+  {
+    "id": "jetzt-fahrn-wir-uebern-see",
+    "title": "Jetzt fahrn wir übern See",
+    "category": "Volkslieder",
+    "language": "de",
+    "semitoneSpan": 14,
+    "fits18String": false,
+    "bars": 25,
+    "file": "songs/jetzt-fahrn-wir-uebern-see.mxl"
+  },
+  {
+    "id": "kein-schoener-land-in-dieser-zeit",
+    "title": "Kein schöner Land in dieser Zeit",
+    "category": "Volkslieder",
+    "language": "de",
+    "semitoneSpan": 12,
+    "fits18String": true,
+    "bars": 11,
+    "file": "songs/kein-schoener-land-in-dieser-zeit.mxl"
+  },
+  {
+    "id": "lang-lang-ist-s-her",
+    "title": "Lang, lang ist's her",
+    "category": "Volkslieder",
+    "language": "de",
+    "semitoneSpan": 14,
+    "fits18String": true,
+    "bars": 16,
+    "file": "songs/lang-lang-ist-s-her.mxl"
+  },
+  {
+    "id": "loch-lomond",
+    "title": "Loch Lomond",
+    "category": "Volkslieder",
+    "language": "en",
+    "semitoneSpan": 17,
+    "fits18String": true,
+    "bars": 17,
+    "file": "songs/loch-lomond.mxl"
+  },
+  {
+    "id": "oh-susanna",
+    "title": "Oh! Susanna",
+    "category": "Volkslieder",
+    "language": "en",
+    "semitoneSpan": 9,
+    "fits18String": true,
+    "bars": 17,
+    "file": "songs/oh-susanna.mxl"
+  },
+  {
+    "id": "scarborough-fair",
+    "title": "Scarborough Fair",
+    "category": "Volkslieder",
+    "language": "en",
+    "semitoneSpan": 14,
+    "fits18String": false,
+    "bars": 32,
+    "file": "songs/scarborough-fair.mxl"
+  },
+  {
+    "id": "the-skye-boat-song",
+    "title": "The Skye Boat Song",
+    "category": "Volkslieder",
+    "language": "en",
+    "semitoneSpan": 12,
+    "fits18String": true,
+    "bars": 16,
+    "file": "songs/the-skye-boat-song.mxl"
+  },
+  {
+    "id": "the-water-is-wide",
+    "title": "The Water Is Wide",
+    "category": "Volkslieder",
+    "language": "en",
+    "semitoneSpan": 12,
+    "fits18String": true,
+    "bars": 12,
+    "file": "songs/the-water-is-wide.mxl"
+  },
+  {
+    "id": "wayfaring-stranger",
+    "title": "Wayfaring Stranger",
+    "category": "Volkslieder",
+    "language": "en",
+    "semitoneSpan": 14,
+    "fits18String": true,
+    "bars": 17,
+    "file": "songs/wayfaring-stranger.mxl"
+  },
+  {
+    "id": "zum-tanze-da-geht-ein-maedel",
+    "title": "Zum Tanze, da geht ein Mädel",
+    "category": "Volkslieder",
+    "language": "de",
+    "semitoneSpan": 9,
+    "fits18String": true,
+    "bars": 7,
+    "file": "songs/zum-tanze-da-geht-ein-maedel.mxl"
+  },
+  {
+    "id": "aennchen-von-tharau",
+    "title": "Ännchen von Tharau",
+    "category": "Volkslieder",
+    "language": "de",
+    "semitoneSpan": 10,
+    "fits18String": true,
+    "bars": 24,
+    "file": "songs/aennchen-von-tharau.mxl"
+  },
+  {
+    "id": "alle-jahre-wieder",
+    "title": "Alle Jahre wieder",
+    "category": "Weihnachtslieder",
+    "language": "de",
+    "semitoneSpan": 12,
+    "fits18String": true,
+    "bars": 8,
+    "file": "songs/alle-jahre-wieder.mxl"
+  },
+  {
+    "id": "am-weihnachtsbaum-die-lichter-brennen",
+    "title": "Am Weihnachtsbaum die Lichter brennen",
+    "category": "Weihnachtslieder",
+    "language": "de",
+    "semitoneSpan": 12,
+    "fits18String": true,
+    "bars": 9,
+    "file": "songs/am-weihnachtsbaum-die-lichter-brennen.mxl"
+  },
+  {
+    "id": "carol-of-the-bells",
+    "title": "Carol of the Bells (Schtschedryk)",
+    "category": "Weihnachtslieder",
+    "language": "instrumental",
+    "semitoneSpan": 12,
+    "fits18String": true,
+    "bars": 24,
+    "file": "songs/carol-of-the-bells.mxl"
+  },
+  {
+    "id": "es-kommt-ein-schiff-geladen",
+    "title": "Es kommt ein Schiff, geladen",
+    "category": "Weihnachtslieder",
+    "language": "de",
+    "semitoneSpan": 14,
+    "fits18String": true,
+    "bars": 11,
+    "file": "songs/es-kommt-ein-schiff-geladen.mxl"
+  },
+  {
+    "id": "es-wird-schon-gleich-dumpa",
+    "title": "Es wird schon gleich dumpa",
+    "category": "Weihnachtslieder",
+    "language": "de",
+    "semitoneSpan": 12,
+    "fits18String": true,
+    "bars": 21,
+    "file": "songs/es-wird-schon-gleich-dumpa.mxl"
+  },
+  {
+    "id": "god-rest-ye-merry-gentlemen",
+    "title": "God Rest Ye Merry, Gentlemen",
+    "category": "Weihnachtslieder",
+    "language": "en",
+    "semitoneSpan": 14,
+    "fits18String": true,
+    "bars": 20,
+    "file": "songs/god-rest-ye-merry-gentlemen.mxl"
+  },
+  {
+    "id": "ihr-kinderlein-kommet",
+    "title": "Ihr Kinderlein, kommet",
+    "category": "Weihnachtslieder",
+    "language": "de",
+    "semitoneSpan": 13,
+    "fits18String": true,
+    "bars": 9,
+    "file": "songs/ihr-kinderlein-kommet.mxl"
+  },
+  {
+    "id": "jingle-bells",
+    "title": "Jingle Bells",
+    "category": "Weihnachtslieder",
+    "language": "en",
+    "semitoneSpan": 14,
+    "fits18String": false,
+    "bars": 32,
+    "file": "songs/jingle-bells.mxl"
+  },
+  {
+    "id": "kommet-ihr-hirten",
+    "title": "Kommet, ihr Hirten",
+    "category": "Weihnachtslieder",
+    "language": "de",
+    "semitoneSpan": 10,
+    "fits18String": false,
+    "bars": 32,
+    "file": "songs/kommet-ihr-hirten.mxl"
+  },
+  {
+    "id": "lasst-uns-froh-und-munter-sein",
+    "title": "Lasst uns froh und munter sein",
+    "category": "Weihnachtslieder",
+    "language": "de",
+    "semitoneSpan": 12,
+    "fits18String": true,
+    "bars": 10,
+    "file": "songs/lasst-uns-froh-und-munter-sein.mxl"
+  },
+  {
+    "id": "leise-rieselt-der-schnee",
+    "title": "Leise rieselt der Schnee",
+    "category": "Weihnachtslieder",
+    "language": "de",
+    "semitoneSpan": 10,
+    "fits18String": true,
+    "bars": 16,
+    "file": "songs/leise-rieselt-der-schnee.mxl"
+  },
+  {
+    "id": "macht-hoch-die-tuer",
+    "title": "Macht hoch die Tür",
+    "category": "Weihnachtslieder",
+    "language": "de",
+    "semitoneSpan": 9,
+    "fits18String": true,
+    "bars": 17,
+    "file": "songs/macht-hoch-die-tuer.mxl"
+  },
+  {
+    "id": "morgen-kommt-der-weihnachtsmann",
+    "title": "Morgen kommt der Weihnachtsmann",
+    "category": "Weihnachtslieder",
+    "language": "de",
+    "semitoneSpan": 9,
+    "fits18String": true,
+    "bars": 12,
+    "file": "songs/morgen-kommt-der-weihnachtsmann.mxl"
+  },
+  {
+    "id": "morgen-kinder-wird-s-was-geben",
+    "title": "Morgen, Kinder, wird's was geben",
+    "category": "Weihnachtslieder",
+    "language": "de",
+    "semitoneSpan": 14,
+    "fits18String": true,
+    "bars": 24,
+    "file": "songs/morgen-kinder-wird-s-was-geben.mxl"
+  },
+  {
+    "id": "noel-nouvelet",
+    "title": "Noël nouvelet",
+    "category": "Weihnachtslieder",
+    "language": "fr",
+    "semitoneSpan": 14,
+    "fits18String": true,
+    "bars": 16,
+    "file": "songs/noel-nouvelet.mxl"
+  },
+  {
+    "id": "nun-komm-der-heiden-heiland",
+    "title": "Nun komm, der Heiden Heiland",
+    "category": "Weihnachtslieder",
+    "language": "de",
+    "semitoneSpan": 9,
+    "fits18String": true,
+    "bars": 8,
+    "file": "songs/nun-komm-der-heiden-heiland.mxl"
+  },
+  {
+    "id": "schneefloeckchen-weissroeckchen",
+    "title": "Schneeflöckchen, Weißröckchen",
+    "category": "Weihnachtslieder",
+    "language": "de",
+    "semitoneSpan": 12,
+    "fits18String": true,
+    "bars": 8,
+    "file": "songs/schneefloeckchen-weissroeckchen.mxl"
   }
 ]
