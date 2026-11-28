@@ -26,9 +26,20 @@
         "minLength": 1,
         "description": "Song display title."
       },
+      "composer": {
+        "type": "string",
+        "description": "Optional composer, arranger, or regional origin."
+      },
       "category": {
         "type": "string",
-        "enum": ["Weihnachtslieder", "Volkslieder", "Kinderlieder", "Klassik"],
+        "enum": [
+          "Volkslieder",
+          "Lieder & Chansons",
+          "Weltmusik & Folklore",
+          "Klassik",
+          "Kinderlieder",
+          "Weihnachtslieder"
+        ],
         "description": "Catalog filter category."
       },
       "language": {
