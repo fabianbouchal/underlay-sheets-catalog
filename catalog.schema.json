@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/underlay-sheets-catalog/catalog.schema.json",
+  "title": "Tabletop Harp Underlay Sheets Song Catalog",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "title",
+      "category",
+      "language",
+      "semitoneSpan",
+      "fits18String",
+      "bars",
+      "file"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^[a-z0-9-]+$",
+        "description": "Unique URL-safe song identifier."
+      },
+      "title": {
+        "type": "string",
+        "minLength": 1,
+        "description": "Song display title."
+      },
+      "category": {
+        "type": "string",
+        "enum": ["Weihnachtslieder", "Volkslieder", "Kinderlieder", "Klassik"],
+        "description": "Catalog filter category."
+      },
+      "language": {
+        "type": "string",
+        "description": "ISO 639-1 code (de, en, fr, la) or 'instrumental'."
+      },
+      "semitoneSpan": {
+        "type": "integer",
+        "minimum": 0,
+        "description": "Total semitone span between highest and lowest melody pitch."
+      },
+      "fits18String": {
+        "type": "boolean",
+        "description": "Whether the melody fits within an 18-string chromatic tabletop harp (B3..E5, 17 semitone max span) on 1 page."
+      },
+      "bars": {
+        "type": "integer",
+        "minimum": 1,
+        "description": "Number of measures in the piece."
+      },
+      "file": {
+        "type": "string",
+        "pattern": "^songs/.+\\.(mxl|mid|musicxml)$",
+        "description": "Relative path to the score asset inside the catalog repository."
+      }
+    },
+    "additionalProperties": false
+  }
+}
